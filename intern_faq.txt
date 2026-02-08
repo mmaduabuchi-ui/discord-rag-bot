@@ -1,0 +1,7 @@
+Intern FAQ:
+Q: What is this project about?
+A: It is a Discord RAG bot for answering questions using documents.
+Q: Who should join the AI bootcamp?
+A: Anyone interested in AI and data science with Python.
+Q: How do I contribute to the RAG bot?
+A: By adding new documents, improving embeddings, or connecting to the Discord bot.

@@ -1,0 +1,7 @@
+Training for AI Engineer Interns:
+- Python programming
+- Data preprocessing
+- Machine Learning fundamentals
+- Deep Learning with PyTorch/TensorFlow
+- Large Language Models (LLMs) and RAG
+- Project-based assessments

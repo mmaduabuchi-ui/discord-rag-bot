@@ -1,0 +1,3 @@
+Deep Learning is a subset of machine learning that uses neural networks with many layers.
+It excels at processing images, audio, and text.
+Popular frameworks include TensorFlow and PyTorch.

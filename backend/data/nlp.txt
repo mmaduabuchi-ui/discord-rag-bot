@@ -1,0 +1,3 @@
+Natural Language Processing (NLP) is the field of AI that focuses on understanding and generating human language.
+It powers chatbots, sentiment analysis, and translation tools.
+Techniques include tokenization, embeddings, and transformers.

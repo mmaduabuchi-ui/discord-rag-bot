@@ -1,0 +1,3 @@
+AI Bootcamp Journey:
+Participants start with Python basics, then move on to machine learning, NLP, and finally Retrieval-Augmented Generation (RAG) projects.
+The bootcamp emphasizes hands-on exercises and real-world AI applications.

@@ -1,0 +1,3 @@
+Machine Learning (ML) is a subset of AI where computers learn patterns from data without explicit programming.
+It includes supervised, unsupervised, and reinforcement learning.
+ML is widely used in recommendation systems, NLP, and computer vision.

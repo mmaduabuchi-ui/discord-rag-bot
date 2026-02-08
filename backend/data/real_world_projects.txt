@@ -1,0 +1,3 @@
+Real-world AI projects help students apply their knowledge in practical scenarios.
+Examples include chatbots, recommendation engines, image classifiers, and sentiment analysis.
+Projects reinforce skills in Python, ML, and deep learning.

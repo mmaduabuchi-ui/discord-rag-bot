@@ -1,0 +1,3 @@
+Data preprocessing is the process of cleaning and transforming raw data for ML models.
+Steps include removing missing values, normalization, encoding categorical variables, and splitting data into training and testing sets.
+High-quality preprocessing improves model performance.

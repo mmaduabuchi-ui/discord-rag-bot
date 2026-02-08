@@ -1,0 +1,3 @@
+Transformers are a type of deep learning model designed for sequence data like text.
+They are the backbone of modern NLP models like BERT, GPT, and T5.
+Transformers use attention mechanisms to process all tokens simultaneously.

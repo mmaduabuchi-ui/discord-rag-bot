@@ -1,0 +1,6 @@
+AI Bootcamp Journey
+
+The AI Bootcamp teaches students machine learning, deep learning,
+and natural language processing.
+
+Students build real-world projects using Python and AI models.

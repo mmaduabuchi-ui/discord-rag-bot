@@ -1,0 +1,3 @@
+Computer Vision (CV) is an AI field that enables machines to interpret visual data from the world.
+Applications include facial recognition, self-driving cars, and medical imaging.
+Techniques include image classification, object detection, and segmentation.
